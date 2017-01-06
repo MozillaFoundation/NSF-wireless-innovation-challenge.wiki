@@ -39,7 +39,7 @@ The above changes will be limited to copy and content changes. Copy and content 
 
 # Phase 3: Challenge management
 Site will be updated to reflect status changes, potentially including:
-* Announcing selection of finalists to advance to second round (what additional content might be needed at this point - project descriptions?)
+* Announcing selection of finalists to advance to second round; provide links to documentation
 * Announcing winners; provide links to documentation
 
 # Phase 4: Maintenance or Sunset
