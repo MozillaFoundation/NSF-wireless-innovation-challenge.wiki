@@ -25,7 +25,7 @@
 ## Deployment
 * Target deployment date: **Wednesday, Feb 15**
 * Dependencies and risks: minimal since no user data is being collected; need decision about domain three weeks in advance in order to acquire if needed
-* **We will also need to know who from the program team will give the final OK to push the site from staging to production.**
+* **Mehan and An-Me will provide final OK before deployment.**
 
 # Phase 1.5: Post-Launch tweaking
 During the pre-launch QA phase, we will likely only have time to fix bugs deemed critical. After the launch, we can resolve other issues, including minor copy changes discovered during QA or based on initial audience feedback.
