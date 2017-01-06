@@ -17,7 +17,10 @@
 * Dependencies and risks: need decisions about domain and tech stack
 
 ## QA
-* QA / Fixes: **starting Feb 6**, we will need several hours of time from Mehan or others (including NSF?) who can carefully review the site for errors and bugs. The production team will also dedicate time to QA, and to fixing launch-preventing issues, but program staff provide an important critical eye at this time. 
+* QA / Fixes: **starting Feb 6**, we will need several hours of time from Mehan and An-Me to carefully review the site for errors and bugs. The production team will also dedicate time to QA, and to fixing launch-preventing issues, but program staff provide an important critical eye at this time. 
+
+## NSF Approval
+* Concurrent with QA process, Mehan to coordinate with NSF starting Thursday, February 9th. This gives them ample time to approve in advance of deployment.
 
 ## Deployment
 * Target deployment date: **Wednesday, Feb 15**
