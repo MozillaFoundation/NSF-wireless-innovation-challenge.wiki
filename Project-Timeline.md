@@ -42,5 +42,5 @@ Site will be updated to reflect status changes, potentially including:
 * Announcing selection of finalists to advance to second round (what additional content might be needed at this point - project descriptions?)
 * Announcing winners; provide links to documentation
 
-Phase 4: Maintenance or Sunset
+# Phase 4: Maintenance or Sunset
 * Dependent on decisions about migrating content to MLN site
