@@ -29,7 +29,7 @@ During the pre-launch QA phase, we will likely only have time to fix bugs deemed
 
 # Phase 2: Hackathon management
 Site will be updated to reflect status changes, potentially including:
-* hackathons are closed; users can no longer sign up to attend (if needed)
+* hackathons are closed; users can no longer apply to attend (if needed)
 * hackathons have passed (will there be any additional content at this point? Photos, blog posts, a summary?)
 
 The above changes will be limited to copy and content changes. Copy and content changes should be submitted 10 days prior to when change should be live, in case additional design work is needed (e.g. photo treatments, layout changes)
