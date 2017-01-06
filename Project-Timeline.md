@@ -33,14 +33,14 @@ During the pre-launch QA phase, we will likely only have time to fix bugs deemed
 # Phase 2: Hackathon management
 Site will be updated to reflect status changes, potentially including:
 * hackathons are closed; users can no longer apply to attend (if needed)
-* hackathons have passed (will there be any additional content at this point? Photos, blog posts, a summary?)
+* hackathons have passed; provide links to documentation
 
 The above changes will be limited to copy and content changes. Copy and content changes should be submitted 10 days prior to when change should be live, in case additional design work is needed (e.g. photo treatments, layout changes)
 
 # Phase 3: Challenge management
 Site will be updated to reflect status changes, potentially including:
 * Announcing selection of finalists to advance to second round (what additional content might be needed at this point - project descriptions?)
-* Announcing winners (what additional content might be needed at this point - judge bios; winner bios; project plans, photos?)
+* Announcing winners; provide links to documentation
 
 Phase 4: Maintenance or Sunset
-Once the challenge is over, will we maintain the site or retire it?
+* Dependent on decisions about migrating content to MLN site
