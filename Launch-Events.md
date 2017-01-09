@@ -1,1 +1,1 @@
-Launch Events
+Information on the four launch events and link to the registration form. This will likely be 2-3 paragraphs of text.
