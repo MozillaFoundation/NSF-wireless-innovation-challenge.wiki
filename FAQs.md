@@ -1,1 +1,1 @@
-FAQs
+This section will contain frequently asked questions about the challenges, likely somewhere between 2-4 paragraphs of text.
