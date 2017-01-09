@@ -1,1 +1,1 @@
-(Link to discussion forum)
+[This does not need to be its own page--just a link out to the discussion sub-forum, which will likely live on [the MLN Discourse instance](https://forum.learning.mozilla.org/)]
