@@ -1,1 +1,1 @@
-This section will contain specific technical requirements for Challenge #1 ("Off-the-Grid-Internet Challenge"). This section will likely be 3-4 paragraphs of text.
+This section will contain specific technical requirements for Challenge #2 ("Smart Community Networks Challenge"). This section will likely be 3-4 paragraphs of text.
