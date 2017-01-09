@@ -1,1 +1,1 @@
-Challenge 1 Requirements
+This section will contain specific technical requirements for Challenge #1 ("Off-the-Grid-Internet Challenge"). This section will likely be 2-3 paragraphs of text.
